@@ -1,0 +1,66 @@
+[
+    {
+        "merged": "com.calendartodo.app-mergeDebugResources-3:/layout/item_subtask_list.xml",
+        "source": "com.calendartodo.app-main-6:/layout/item_subtask_list.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-mergeDebugResources-3:/layout/dialog_subtask_approval.xml",
+        "source": "com.calendartodo.app-main-6:/layout/dialog_subtask_approval.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-mergeDebugResources-3:/layout/item_task_card.xml",
+        "source": "com.calendartodo.app-main-6:/layout/item_task_card.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-mergeDebugResources-3:/layout/activity_task_detail.xml",
+        "source": "com.calendartodo.app-main-6:/layout/activity_task_detail.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-mergeDebugResources-3:/layout/item_empty_slot.xml",
+        "source": "com.calendartodo.app-main-6:/layout/item_empty_slot.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-mergeDebugResources-3:/layout/item_week_day.xml",
+        "source": "com.calendartodo.app-main-6:/layout/item_week_day.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-mergeDebugResources-3:/layout/fragment_weekly.xml",
+        "source": "com.calendartodo.app-main-6:/layout/fragment_weekly.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-mergeDebugResources-3:/layout/fragment_monthly.xml",
+        "source": "com.calendartodo.app-main-6:/layout/fragment_monthly.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-mergeDebugResources-3:/layout/item_slot_header.xml",
+        "source": "com.calendartodo.app-main-6:/layout/item_slot_header.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-mergeDebugResources-3:/layout/item_month_day.xml",
+        "source": "com.calendartodo.app-main-6:/layout/item_month_day.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-mergeDebugResources-3:/layout/activity_approval.xml",
+        "source": "com.calendartodo.app-main-6:/layout/activity_approval.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-mergeDebugResources-3:/layout/activity_main.xml",
+        "source": "com.calendartodo.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-mergeDebugResources-3:/layout/item_approval.xml",
+        "source": "com.calendartodo.app-main-6:/layout/item_approval.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-mergeDebugResources-3:/layout/activity_add_task.xml",
+        "source": "com.calendartodo.app-main-6:/layout/activity_add_task.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-mergeDebugResources-3:/layout/fragment_daily.xml",
+        "source": "com.calendartodo.app-main-6:/layout/fragment_daily.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-mergeDebugResources-3:/layout/item_subtask_approval.xml",
+        "source": "com.calendartodo.app-main-6:/layout/item_subtask_approval.xml"
+    }
+]

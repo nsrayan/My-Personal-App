@@ -1,0 +1,150 @@
+[
+    {
+        "merged": "com.calendartodo.app-debug-4:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.calendartodo.app-main-6:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-debug-4:/layout_activity_task_detail.xml.flat",
+        "source": "com.calendartodo.app-main-6:/layout/activity_task_detail.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-debug-4:/drawable_ic_chevron_right.xml.flat",
+        "source": "com.calendartodo.app-main-6:/drawable/ic_chevron_right.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-debug-4:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.calendartodo.app-main-6:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-debug-4:/layout_activity_approval.xml.flat",
+        "source": "com.calendartodo.app-main-6:/layout/activity_approval.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-debug-4:/drawable_ic_delete.xml.flat",
+        "source": "com.calendartodo.app-main-6:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-debug-4:/drawable_ic_calendar_day.xml.flat",
+        "source": "com.calendartodo.app-main-6:/drawable/ic_calendar_day.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-debug-4:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.calendartodo.app-main-6:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.calendartodo.app-debug-4:/layout_fragment_daily.xml.flat",
+        "source": "com.calendartodo.app-main-6:/layout/fragment_daily.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-debug-4:/drawable_spinner_background.xml.flat",
+        "source": "com.calendartodo.app-main-6:/drawable/spinner_background.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-debug-4:/layout_item_empty_slot.xml.flat",
+        "source": "com.calendartodo.app-main-6:/layout/item_empty_slot.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-debug-4:/layout_dialog_subtask_approval.xml.flat",
+        "source": "com.calendartodo.app-main-6:/layout/dialog_subtask_approval.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-debug-4:/layout_item_month_day.xml.flat",
+        "source": "com.calendartodo.app-main-6:/layout/item_month_day.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-debug-4:/layout_activity_main.xml.flat",
+        "source": "com.calendartodo.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-debug-4:/drawable_ic_notification.xml.flat",
+        "source": "com.calendartodo.app-main-6:/drawable/ic_notification.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-debug-4:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.calendartodo.app-main-6:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.calendartodo.app-debug-4:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.calendartodo.app-main-6:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-debug-4:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.calendartodo.app-main-6:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.calendartodo.app-debug-4:/drawable_circle_dot.xml.flat",
+        "source": "com.calendartodo.app-main-6:/drawable/circle_dot.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-debug-4:/layout_item_task_card.xml.flat",
+        "source": "com.calendartodo.app-main-6:/layout/item_task_card.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-debug-4:/drawable_ic_calendar_week.xml.flat",
+        "source": "com.calendartodo.app-main-6:/drawable/ic_calendar_week.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-debug-4:/drawable_ic_add.xml.flat",
+        "source": "com.calendartodo.app-main-6:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-debug-4:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.calendartodo.app-main-6:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.calendartodo.app-debug-4:/layout_item_week_day.xml.flat",
+        "source": "com.calendartodo.app-main-6:/layout/item_week_day.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-debug-4:/layout_fragment_weekly.xml.flat",
+        "source": "com.calendartodo.app-main-6:/layout/fragment_weekly.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-debug-4:/drawable_ic_launcher_image.png.flat",
+        "source": "com.calendartodo.app-main-6:/drawable/ic_launcher_image.png"
+    },
+    {
+        "merged": "com.calendartodo.app-debug-4:/layout_item_slot_header.xml.flat",
+        "source": "com.calendartodo.app-main-6:/layout/item_slot_header.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-debug-4:/layout_item_subtask_list.xml.flat",
+        "source": "com.calendartodo.app-main-6:/layout/item_subtask_list.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-debug-4:/drawable_ic_calendar_month.xml.flat",
+        "source": "com.calendartodo.app-main-6:/drawable/ic_calendar_month.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-debug-4:/menu_menu_bottom_nav.xml.flat",
+        "source": "com.calendartodo.app-main-6:/menu/menu_bottom_nav.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-debug-4:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.calendartodo.app-main-6:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.calendartodo.app-debug-4:/drawable_ic_chevron_left.xml.flat",
+        "source": "com.calendartodo.app-main-6:/drawable/ic_chevron_left.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-debug-4:/layout_item_approval.xml.flat",
+        "source": "com.calendartodo.app-main-6:/layout/item_approval.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-debug-4:/menu_menu_task_detail.xml.flat",
+        "source": "com.calendartodo.app-main-6:/menu/menu_task_detail.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-debug-4:/layout_item_subtask_approval.xml.flat",
+        "source": "com.calendartodo.app-main-6:/layout/item_subtask_approval.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-debug-4:/layout_fragment_monthly.xml.flat",
+        "source": "com.calendartodo.app-main-6:/layout/fragment_monthly.xml"
+    },
+    {
+        "merged": "com.calendartodo.app-debug-4:/layout_activity_add_task.xml.flat",
+        "source": "com.calendartodo.app-main-6:/layout/activity_add_task.xml"
+    }
+]

@@ -1,0 +1,3 @@
+com.calendartodo.app.test
+style WhiteBackgroundDialogTheme
+style WhiteBackgroundTheme

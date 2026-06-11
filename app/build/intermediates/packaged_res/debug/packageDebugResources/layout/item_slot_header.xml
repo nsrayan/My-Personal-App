@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingHorizontal="16dp"
+    android:paddingVertical="8dp">
+
+    <View
+        android:layout_width="4dp"
+        android:layout_height="24dp"
+        android:background="@color/primary"
+        android:layout_marginEnd="12dp" />
+
+    <TextView
+        android:id="@+id/text_slot_label"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:textColor="@color/on_surface_variant"
+        android:textAllCaps="true"
+        android:letterSpacing="0.05" />
+
+</LinearLayout>

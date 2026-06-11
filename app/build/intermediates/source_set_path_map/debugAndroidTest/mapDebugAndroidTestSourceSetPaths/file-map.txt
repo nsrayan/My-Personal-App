@@ -1,0 +1,6 @@
+com.calendartodo.app.test.app-androidTest-0 C:\Users\Hp\AndroidStudioProjects\MyPA\app\build\generated\res\resValues\androidTest\debug
+com.calendartodo.app.test.app-mergeDebugAndroidTestResources-1 C:\Users\Hp\AndroidStudioProjects\MyPA\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.calendartodo.app.test.app-mergeDebugAndroidTestResources-2 C:\Users\Hp\AndroidStudioProjects\MyPA\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.calendartodo.app.test.app-debugAndroidTest-3 C:\Users\Hp\AndroidStudioProjects\MyPA\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
+com.calendartodo.app.test.app-annotation-experimental-1.4.0-4 D:\Android Studio\GradleCache\caches\transforms-4\7f92656c175c84d4bc987b18dba395f4\transformed\annotation-experimental-1.4.0\res
+com.calendartodo.app.test.app-core-1.5.0-5 D:\Android Studio\GradleCache\caches\transforms-4\c5ffd28b997e07869fa64acbed8bee31\transformed\core-1.5.0\res

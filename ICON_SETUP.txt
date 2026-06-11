@@ -1,0 +1,30 @@
+=== LAUNCHER ICON SETUP INSTRUCTIONS ===
+
+The icon image you uploaded needs to be saved as PNG files in multiple locations.
+
+MANUAL METHOD (Recommended):
+-----------------------------
+1. Right-click the icon image in the chat
+2. Save it to your computer
+3. Open it in an image editor (Paint, Paint.NET, GIMP, etc.)
+4. Resize and save it to each of these folders:
+
+Size      | Folder Path                                           | Filename
+----------|-------------------------------------------------------|------------------
+48x48     | app\src\main\res\mipmap-mdpi\                         | ic_launcher.png
+72x72     | app\src\main\res\mipmap-hdpi\                         | ic_launcher.png
+96x96     | app\src\main\res\mipmap-xhdpi\                       | ic_launcher.png
+144x144   | app\src\main\res\mipmap-xxhdpi\                       | ic_launcher.png
+192x192   | app\src\main\res\mipmap-xxxhdpi\                     | ic_launcher.png
+
+5. In Android Studio, Build -> Rebuild Project
+6. Run the app - your icon will appear!
+
+ALTERNATIVE (Single Image):
+---------------------------
+If you just want to quickly test without resizing:
+1. Save the image as ic_launcher.png
+2. Copy it to ALL 5 folders listed above
+3. Android will scale it automatically
+
+The icon folders have already been created for you.

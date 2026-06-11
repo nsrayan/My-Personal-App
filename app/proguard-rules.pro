@@ -1,0 +1,6 @@
+-keep class com.calendartodo.app.data.model.** { *; }
+-keep class com.calendartodo.app.data.remote.** { *; }
+-keepattributes Signature
+-keepattributes *Annotation*
+-dontwarn okhttp3.**
+-dontwarn retrofit2.**

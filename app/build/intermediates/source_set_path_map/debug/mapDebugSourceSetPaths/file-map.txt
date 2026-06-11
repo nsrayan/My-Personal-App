@@ -1,0 +1,63 @@
+com.calendartodo.app-pngs-0 C:\Users\Hp\AndroidStudioProjects\MyPA\app\build\generated\res\pngs\debug
+com.calendartodo.app-resValues-1 C:\Users\Hp\AndroidStudioProjects\MyPA\app\build\generated\res\resValues\debug
+com.calendartodo.app-packageDebugResources-2 C:\Users\Hp\AndroidStudioProjects\MyPA\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.calendartodo.app-packageDebugResources-3 C:\Users\Hp\AndroidStudioProjects\MyPA\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.calendartodo.app-debug-4 C:\Users\Hp\AndroidStudioProjects\MyPA\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.calendartodo.app-debug-5 C:\Users\Hp\AndroidStudioProjects\MyPA\app\src\debug\res
+com.calendartodo.app-main-6 C:\Users\Hp\AndroidStudioProjects\MyPA\app\src\main\res
+com.calendartodo.app-savedstate-1.2.1-7 D:\Android Studio\GradleCache\caches\transforms-4\004e1000bd5b46f8cc1357dd91c1c1fd\transformed\savedstate-1.2.1\res
+com.calendartodo.app-navigation-runtime-ktx-2.7.7-8 D:\Android Studio\GradleCache\caches\transforms-4\0754e49ea6735175e946dbc2b589be15\transformed\navigation-runtime-ktx-2.7.7\res
+com.calendartodo.app-navigation-ui-2.7.7-9 D:\Android Studio\GradleCache\caches\transforms-4\08b595c1c0e8d227619de23b3431a72c\transformed\navigation-ui-2.7.7\res
+com.calendartodo.app-fragment-1.6.2-10 D:\Android Studio\GradleCache\caches\transforms-4\17cf1a70362463d61f2da8a2095ce1ef\transformed\fragment-1.6.2\res
+com.calendartodo.app-lifecycle-viewmodel-savedstate-2.8.0-11 D:\Android Studio\GradleCache\caches\transforms-4\1807d54fab8a3b9b21b5a61d0156b6be\transformed\lifecycle-viewmodel-savedstate-2.8.0\res
+com.calendartodo.app-savedstate-ktx-1.2.1-12 D:\Android Studio\GradleCache\caches\transforms-4\1d749279d4011f23464576e7c32b7582\transformed\savedstate-ktx-1.2.1\res
+com.calendartodo.app-profileinstaller-1.3.1-13 D:\Android Studio\GradleCache\caches\transforms-4\2519471323c755c58451371157e50a26\transformed\profileinstaller-1.3.1\res
+com.calendartodo.app-navigation-ui-ktx-2.7.7-14 D:\Android Studio\GradleCache\caches\transforms-4\2c758006d8522e1f66e3e8d35024eaa4\transformed\navigation-ui-ktx-2.7.7\res
+com.calendartodo.app-emoji2-1.3.0-15 D:\Android Studio\GradleCache\caches\transforms-4\35c9068c08b31d9cfb4b46a6eeaa24e0\transformed\emoji2-1.3.0\res
+com.calendartodo.app-viewpager2-1.1.0-16 D:\Android Studio\GradleCache\caches\transforms-4\362900a2708c452f95e04ede3c021507\transformed\viewpager2-1.1.0\res
+com.calendartodo.app-recyclerview-1.3.2-17 D:\Android Studio\GradleCache\caches\transforms-4\36d7843618e1503f975036d43efa685b\transformed\recyclerview-1.3.2\res
+com.calendartodo.app-material-1.12.0-18 D:\Android Studio\GradleCache\caches\transforms-4\373c9795d275b9897f7dad445d4b756b\transformed\material-1.12.0\res
+com.calendartodo.app-transition-1.5.0-19 D:\Android Studio\GradleCache\caches\transforms-4\50049b65903577da541f2e704b440abf\transformed\transition-1.5.0\res
+com.calendartodo.app-navigation-common-ktx-2.7.7-20 D:\Android Studio\GradleCache\caches\transforms-4\51d7efab7dc8d523183a3367cb7095b6\transformed\navigation-common-ktx-2.7.7\res
+com.calendartodo.app-lifecycle-livedata-core-ktx-2.8.0-21 D:\Android Studio\GradleCache\caches\transforms-4\52476bdff28878fa589f9d135f09692d\transformed\lifecycle-livedata-core-ktx-2.8.0\res
+com.calendartodo.app-lifecycle-livedata-core-2.8.0-22 D:\Android Studio\GradleCache\caches\transforms-4\581fbfecc100bf5181a984d5d74dac37\transformed\lifecycle-livedata-core-2.8.0\res
+com.calendartodo.app-sqlite-framework-2.4.0-23 D:\Android Studio\GradleCache\caches\transforms-4\58e91d13681a05f1e36c768ad61a913d\transformed\sqlite-framework-2.4.0\res
+com.calendartodo.app-lifecycle-viewmodel-ktx-2.8.0-24 D:\Android Studio\GradleCache\caches\transforms-4\592a9ab75ff2708e66691d277406c8be\transformed\lifecycle-viewmodel-ktx-2.8.0\res
+com.calendartodo.app-slidingpanelayout-1.2.0-25 D:\Android Studio\GradleCache\caches\transforms-4\5b199badab9ac9a33093f0891da4a505\transformed\slidingpanelayout-1.2.0\res
+com.calendartodo.app-work-runtime-2.9.0-26 D:\Android Studio\GradleCache\caches\transforms-4\5b74ed2fabf1e8114c3a831c7880de57\transformed\work-runtime-2.9.0\res
+com.calendartodo.app-constraintlayout-2.1.4-27 D:\Android Studio\GradleCache\caches\transforms-4\5e8c8e042d9e54563f453e28f58243b8\transformed\constraintlayout-2.1.4\res
+com.calendartodo.app-datastore-preferences-release-28 D:\Android Studio\GradleCache\caches\transforms-4\64734e6bfc9b106f7c06bdacb32c9b5b\transformed\datastore-preferences-release\res
+com.calendartodo.app-coordinatorlayout-1.1.0-29 D:\Android Studio\GradleCache\caches\transforms-4\6566c126fbcf5ccba6ff2b5382212390\transformed\coordinatorlayout-1.1.0\res
+com.calendartodo.app-hilt-work-1.2.0-30 D:\Android Studio\GradleCache\caches\transforms-4\6611062bee51d7b611bbc42cf0b55608\transformed\hilt-work-1.2.0\res
+com.calendartodo.app-work-runtime-ktx-2.9.0-31 D:\Android Studio\GradleCache\caches\transforms-4\66a10666c0ca514537381f8cfaaadc55\transformed\work-runtime-ktx-2.9.0\res
+com.calendartodo.app-appcompat-resources-1.7.0-32 D:\Android Studio\GradleCache\caches\transforms-4\6d5d1511f570c17ab670245415d2b6ff\transformed\appcompat-resources-1.7.0\res
+com.calendartodo.app-emoji2-views-helper-1.3.0-33 D:\Android Studio\GradleCache\caches\transforms-4\6dd4ac7643fad42a0d13ab675d80ad76\transformed\emoji2-views-helper-1.3.0\res
+com.calendartodo.app-lifecycle-runtime-ktx-release-34 D:\Android Studio\GradleCache\caches\transforms-4\6e5e5ec32f6ab639716f4dbccfe5248e\transformed\lifecycle-runtime-ktx-release\res
+com.calendartodo.app-navigation-runtime-2.7.7-35 D:\Android Studio\GradleCache\caches\transforms-4\7388bb26fc504a243317d1bcf946663d\transformed\navigation-runtime-2.7.7\res
+com.calendartodo.app-lifecycle-livedata-2.8.0-36 D:\Android Studio\GradleCache\caches\transforms-4\74a5f245a8ceccbc4f36afc0e6717e85\transformed\lifecycle-livedata-2.8.0\res
+com.calendartodo.app-navigation-fragment-2.7.7-37 D:\Android Studio\GradleCache\caches\transforms-4\76fb891449dbbdd9b70aba2a130c6f9b\transformed\navigation-fragment-2.7.7\res
+com.calendartodo.app-datastore-core-release-38 D:\Android Studio\GradleCache\caches\transforms-4\7f2991beef311e870ec292c6c1bb6686\transformed\datastore-core-release\res
+com.calendartodo.app-annotation-experimental-1.4.0-39 D:\Android Studio\GradleCache\caches\transforms-4\7f92656c175c84d4bc987b18dba395f4\transformed\annotation-experimental-1.4.0\res
+com.calendartodo.app-activity-ktx-1.8.0-40 D:\Android Studio\GradleCache\caches\transforms-4\8724d3306c03ee013ec7b2a25a40c598\transformed\activity-ktx-1.8.0\res
+com.calendartodo.app-core-ktx-1.13.1-41 D:\Android Studio\GradleCache\caches\transforms-4\90a2fb3d94aa2de68d38e9bded1c2899\transformed\core-ktx-1.13.1\res
+com.calendartodo.app-sqlite-2.4.0-42 D:\Android Studio\GradleCache\caches\transforms-4\90af6a663f09e52cfda2fe12988776be\transformed\sqlite-2.4.0\res
+com.calendartodo.app-window-1.0.0-43 D:\Android Studio\GradleCache\caches\transforms-4\972850cd79bdf3340649f77f8af6b2fc\transformed\window-1.0.0\res
+com.calendartodo.app-fragment-ktx-1.6.2-44 D:\Android Studio\GradleCache\caches\transforms-4\9f92578a7af326668f3d3f7414a82699\transformed\fragment-ktx-1.6.2\res
+com.calendartodo.app-lifecycle-runtime-release-45 D:\Android Studio\GradleCache\caches\transforms-4\a483e449e61ea82ce7c8063566c9235a\transformed\lifecycle-runtime-release\res
+com.calendartodo.app-room-ktx-2.6.1-46 D:\Android Studio\GradleCache\caches\transforms-4\a5b55543031d9cdc39cd273c4565e65b\transformed\room-ktx-2.6.1\res
+com.calendartodo.app-cardview-1.0.0-47 D:\Android Studio\GradleCache\caches\transforms-4\a6621fcf26259670da9413e57fb35d04\transformed\cardview-1.0.0\res
+com.calendartodo.app-lifecycle-viewmodel-release-48 D:\Android Studio\GradleCache\caches\transforms-4\ace7bfc24b04950d4ee24ab659d53782\transformed\lifecycle-viewmodel-release\res
+com.calendartodo.app-lifecycle-service-2.8.0-49 D:\Android Studio\GradleCache\caches\transforms-4\b010e24e0834464d695ba09c4877c967\transformed\lifecycle-service-2.8.0\res
+com.calendartodo.app-core-runtime-2.2.0-50 D:\Android Studio\GradleCache\caches\transforms-4\b22881d451ea305bc6c1d7d5874aa367\transformed\core-runtime-2.2.0\res
+com.calendartodo.app-startup-runtime-1.1.1-51 D:\Android Studio\GradleCache\caches\transforms-4\b2b5e564cba3f2d12f9c4b2e3983fcb4\transformed\startup-runtime-1.1.1\res
+com.calendartodo.app-navigation-fragment-ktx-2.7.7-52 D:\Android Studio\GradleCache\caches\transforms-4\b30727c625aaa8c704c84a714255aac8\transformed\navigation-fragment-ktx-2.7.7\res
+com.calendartodo.app-customview-poolingcontainer-1.0.0-53 D:\Android Studio\GradleCache\caches\transforms-4\bf97eb46a82ce7de4b697e2feac9ddb1\transformed\customview-poolingcontainer-1.0.0\res
+com.calendartodo.app-appcompat-1.7.0-54 D:\Android Studio\GradleCache\caches\transforms-4\c7735db499d0e5ace5db31ec8a3ae856\transformed\appcompat-1.7.0\res
+com.calendartodo.app-activity-1.8.0-55 D:\Android Studio\GradleCache\caches\transforms-4\cf194b887c42bdca54a90d241aee694f\transformed\activity-1.8.0\res
+com.calendartodo.app-lifecycle-livedata-ktx-2.8.0-56 D:\Android Studio\GradleCache\caches\transforms-4\d885a90ab1c34aee4e319b434875ec74\transformed\lifecycle-livedata-ktx-2.8.0\res
+com.calendartodo.app-lifecycle-process-2.8.0-57 D:\Android Studio\GradleCache\caches\transforms-4\d9382ed82b3359da96fad0fbb7b74d83\transformed\lifecycle-process-2.8.0\res
+com.calendartodo.app-drawerlayout-1.1.1-58 D:\Android Studio\GradleCache\caches\transforms-4\d9d14c94c96f035565737a2f397d9346\transformed\drawerlayout-1.1.1\res
+com.calendartodo.app-room-runtime-2.6.1-59 D:\Android Studio\GradleCache\caches\transforms-4\e2dc092e7698c232fdb5b23b37f1687f\transformed\room-runtime-2.6.1\res
+com.calendartodo.app-datastore-release-60 D:\Android Studio\GradleCache\caches\transforms-4\ed43dbafffa84ecd05a41e17ce5cd3cd\transformed\datastore-release\res
+com.calendartodo.app-core-1.13.1-61 D:\Android Studio\GradleCache\caches\transforms-4\f3e15133d195bdc9d77346b1e3555ad0\transformed\core-1.13.1\res
+com.calendartodo.app-navigation-common-2.7.7-62 D:\Android Studio\GradleCache\caches\transforms-4\fafdd9c5fb23034f50d08405d15b0eb0\transformed\navigation-common-2.7.7\res
